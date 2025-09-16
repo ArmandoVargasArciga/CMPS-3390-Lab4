@@ -3,7 +3,6 @@ package Views;
 import Models.Student;
 
 import javax.swing.*;
-import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
 public class StudentGUI extends JFrame {
@@ -19,6 +18,7 @@ public class StudentGUI extends JFrame {
     private JPanel StudentActions;
     private JButton ButtonAddStudent;
     private JButton ButtonRemoveStudent;
+    private JButton ButtonClear;
     private DefaultListModel<Student> studentData;
 
     public StudentGUI(){
@@ -67,6 +67,10 @@ public class StudentGUI extends JFrame {
 
     public void setRemoveStudentListener(ActionListener listener){
         ButtonRemoveStudent.addActionListener(listener);
+    }
+
+    public void setClearListener(ActionListener listener){
+        ButtonClear.addActionListener(listener);
     }
 
     public void showError(String error){

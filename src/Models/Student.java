@@ -2,7 +2,9 @@ package Models;
 
 import Views.StudentGUI;
 
-public class Student {
+import java.io.Serializable;
+
+public class Student implements Serializable {
     private final String firstName;
     private final String lastName;
     private final int studentID;

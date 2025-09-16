@@ -42,5 +42,12 @@ public class StudentController {
                 view.removeStudent(student);
             }
         });
+
+        view.setClearListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                view.clearForm();
+            }
+        });
     }
 }

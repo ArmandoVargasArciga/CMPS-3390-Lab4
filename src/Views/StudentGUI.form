@@ -110,6 +110,12 @@
               <text value="Remove Student"/>
             </properties>
           </component>
+          <component id="ad9de" class="javax.swing.JButton" binding="ButtonClear">
+            <constraints/>
+            <properties>
+              <text value="Clear"/>
+            </properties>
+          </component>
         </children>
       </grid>
     </children>
